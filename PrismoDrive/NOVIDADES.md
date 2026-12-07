@@ -93,3 +93,4 @@
 • 📅 Carteira: as dívidas que vencem nos próximos 10 dias já aparecem em "Em aberto", mesmo sendo do mês que vem
 • 👆 Tutorial: um passo a passo na própria tela mostra cada parte do app (e a parte Pro para quem tem o Pro). Aparece uma vez; depois é só abrir em Ajuda › Tutorial ou dizer "Ei Prismo, tutorial"
 • 🧠 "Ei Prismo" agora conversa: faz contas e porcentagens ("quanto é 15% de 200?"), diz a hora e a data, o clima de qualquer cidade (hoje e amanhã), a cotação do dólar e do euro, explica "o que é…" pela Wikipédia, conta piada, cara ou coroa e mais. Também entende centavos: "ganhei 1 centavo"
+• 💰 Carteira: ao guardar dinheiro para pagar a parcela, a dívida passa a mostrar só o que falta juntar (ex.: aluguel de R$ 1.000 com R$ 800 guardados mostra R$ 200). Atrasou com juros? O juros soma no que falta. Pagou a parcela, o guardado zera; o guardado para quitar continua. A tela inicial e as contas da semana também mostram o que falta
